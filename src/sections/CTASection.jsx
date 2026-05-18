@@ -2,14 +2,24 @@ import { motion } from "motion/react";
 
 export default function CTASection() {
     return (
-        <motion.div className="max-w-5xl py-16 mt-40 md:pl-20 md:w-full max-md:mx-4 md:mx-auto flex flex-col md:flex-row max-md:gap-6 items-center justify-between text-left bg-gradient-to-b from-emerald-900 to-emerald-950 rounded-2xl p-6 text-white"
+        <motion.div className="surface-panel relative mx-4 mt-40 max-w-6xl overflow-hidden px-6 py-12 text-left md:mx-auto md:flex md:flex-row md:items-center md:justify-between md:px-10"
             initial={{ y: 150, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             viewport={{ once: true }}
             transition={{ type: "spring", stiffness: 320, damping: 70, mass: 1 }}
         >
+            <div className="pointer-events-none absolute -left-10 top-0 size-40 rounded-full bg-emerald-500/20 blur-3xl"></div>
+            <div className="pointer-events-none absolute -right-8 bottom-0 size-40 rounded-full bg-emerald-400/10 blur-3xl"></div>
             <div>
-                <motion.h1 className="text-4xl md:text-[46px] md:leading-[60px] font-semibold bg-gradient-to-r from-white to-emerald-400 text-transparent bg-clip-text"
+                <motion.p className="mb-3 text-xs font-semibold uppercase tracking-[0.24em] text-emerald-200"
+                    initial={{ y: 80, opacity: 0 }}
+                    whileInView={{ y: 0, opacity: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ type: "spring", stiffness: 280, damping: 70, mass: 1 }}
+                >
+                    Reserva más limpia
+                </motion.p>
+                <motion.h1 className="font-display max-w-2xl text-4xl font-semibold tracking-tight text-white md:text-[46px] md:leading-[56px]"
                     initial={{ y: 80, opacity: 0 }}
                     whileInView={{ y: 0, opacity: 1 }}
                     viewport={{ once: true }}
@@ -17,7 +27,7 @@ export default function CTASection() {
                 >
                     ¿Listo para transformar tu negocio?
                 </motion.h1>
-                <motion.p className="bg-gradient-to-r from-white to-emerald-400 text-transparent bg-clip-text text-lg"
+                <motion.p className="mt-3 max-w-xl text-base leading-7 text-slate-400"
                     initial={{ y: 80, opacity: 0 }}
                     whileInView={{ y: 0, opacity: 1 }}
                     viewport={{ once: true }}
@@ -26,7 +36,7 @@ export default function CTASection() {
                     Tu sistema de reservas 24/7 está a un clic de distancia.
                 </motion.p>
             </div>
-            <motion.button className="px-12 py-3 text-slate-800 bg-white hover:bg-slate-200 rounded-full text-sm mt-4"
+            <motion.button className="mt-6 rounded-full bg-emerald-500 px-12 py-3 text-sm font-semibold text-white shadow-[0_14px_34px_-18px_rgba(16,185,129,.85)] transition hover:-translate-y-0.5 hover:bg-emerald-400 md:mt-0"
                 initial={{ y: 80, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}

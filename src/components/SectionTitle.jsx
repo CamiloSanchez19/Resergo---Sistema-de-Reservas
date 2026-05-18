@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 export default function SectionTitle({ text1, text2, text3 }) {
     return (
         <>
-            <motion.p className="text-center font-medium text-emerald-600 mt-28 px-10 py-2 rounded-full bg-emerald-950/70 border border-emerald-800 w-max mx-auto"
+            <motion.p className="mt-28 mx-auto w-max rounded-full border border-emerald-400/20 bg-emerald-400/10 px-5 py-2 text-center text-xs font-semibold uppercase tracking-[0.22em] text-emerald-100 shadow-[0_12px_30px_-20px_rgba(16,185,129,.6)]"
                 initial={{ y: 120, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
@@ -11,7 +11,7 @@ export default function SectionTitle({ text1, text2, text3 }) {
             >
                 {text1}
             </motion.p>
-            <motion.h3 className="text-3xl font-semibold text-center mx-auto mt-4"
+            <motion.h3 className="font-display text-3xl font-semibold tracking-tight text-center mx-auto mt-4 text-slate-50 md:text-4xl"
                 initial={{ y: 120, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
@@ -19,7 +19,7 @@ export default function SectionTitle({ text1, text2, text3 }) {
             >
                 {text2}
             </motion.h3>
-            <motion.p className="text-slate-300 text-center mt-2 max-w-xl mx-auto"
+            <motion.p className="mx-auto mt-3 max-w-2xl text-center text-base leading-7 text-slate-400"
                 initial={{ y: 120, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}

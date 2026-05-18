@@ -1,176 +1,88 @@
-#  Resergo - Sistema de Reservas Automatizado
+# ReserGo
 
-Un moderno sistema de gestión de reservas que funciona **24/7** sin intervención manual. Diseñado para pequeñas y medianas empresas que desean automatizar sus reservas y aumentar su capacidad de conversión.
+ReserGo es una landing page para un sistema de reservas automatizado, pensada para transmitir confianza, claridad y conversión. El proyecto combina una interfaz oscura con acentos verdes, animaciones suaves y una estructura modular para presentar el producto de forma profesional.
 
+## Contenido
 
-## Tabla de Contenidos
+- Descripción general
+- Características principales
+- Tecnologías
+- Requisitos
+- Instalación y uso
+- Scripts disponibles
+- Estructura del proyecto
+- Componentes y secciones
+- Notas de implementación
+- Contacto
 
-- [Características](#características)
-- [Instalación](#instalación)
-- [Uso](#uso)
-- [Estructura del Proyecto](#estructura-del-proyecto)
-- [Tecnologías](#tecnologías)
-- [Scripts Disponibles](#scripts-disponibles)
-- [Componentes](#componentes)
-- [Secciones](#secciones)
-- [Contacto](#contacto)
+## Descripción general
 
-## Características
+La aplicación está construida con React y Vite, y organiza su contenido en secciones reutilizables para facilitar el mantenimiento y futuras extensiones. La experiencia visual está orientada a una presentación comercial limpia, con navegación fluida, jerarquía clara y llamadas a la acción visibles.
 
-✅ **Configuración Rápida** - Comienza en tan solo 5 minutos con setup automatizado  
-✅ **Reservas 24/7** - Sistema completamente automatizado que funciona sin parar  
-✅ **Sin Tarjeta de Crédito** - Prueba gratis sin requerir datos de pago  
-✅ **Prueba Gratuita de 30 Días** - Acceso completo a todas las funciones  
-✅ **Instalación Rápida** - Listo para usar en 15 minutos  
-✅ **Experiencia Perfecta** - Interfaz moderna y responsive en cualquier dispositivo  
-✅ **Altamente Personalizable** - Adapta colores, horarios y flujos a tu negocio  
-✅ **Desplazamiento Suave** - Navegación fluida con Lenis Scroll  
-✅ **Animaciones Dinámicas** - Transiciones profesionales con Motion  
+## Características principales
 
-
+- Navegación fija con versión móvil adaptada
+- Hero section con propuesta de valor y llamada a la acción principal
+- Sección de características con tarjetas reutilizables
+- Testimonios en carrusel continuo
+- Planes de precios con énfasis visual en la opción destacada
+- Formulario de contacto estilizado
+- Bloque final de conversión con CTA principal
+- Desplazamiento suave con Lenis
+- Animaciones de entrada con Motion
 
 ## Tecnologías
 
-### Frontend Framework
-- **React** v19.1.0 - Librería de interfaz de usuario
-- **React Router DOM** v7.8.2 - Enrutamiento de aplicaciones
+- React 19
+- React Router DOM 7
+- Vite
+- Tailwind CSS 4
+- Motion
+- Lenis
+- React Fast Marquee
+- Lucide React
 
-### Estilo y Diseño
-- **Tailwind CSS** v4.1.13 - Framework de CSS utilitario
-- **@tailwindcss/vite** v4.1.13 - Plugin de Vite para Tailwind
+## Requisitos
 
-### Animaciones y UX
-- **Motion** v12.23.12 - Animaciones y transiciones
-- **Lenis** v1.3.11 - Desplazamiento suave y fluido
-- **React Fast Marquee** v1.6.5 - Componente de marquesina
+- Node.js 18 o superior
+- npm
 
-### Iconos
-- **Lucide React** v0.542.0 - Librería de iconos SVG
+## Estructura del proyecto
 
-### Build Tools
-- **Vite** v7.1.2 - Build tool rápido
-- **@vitejs/plugin-react** v5.0.0 - Plugin React para Vite
+- `src/components/`: componentes reutilizables de interfaz
+- `src/data/`: contenido estático del sitio
+- `src/pages/`: páginas de nivel superior
+- `src/sections/`: bloques principales de la landing page
+- `src/globals.css`: estilos globales y base visual
 
-### Desarrollo
-- **ESLint** v9.33.0 - Linter de JavaScript
-- **TypeScript Types** para React y React DOM
+## Componentes y secciones
 
-## Componentes
+### Componentes
 
-### Componentes Principales
+- `Navbar`: navegación principal y versión móvil
+- `Footer`: cierre de página con enlaces y redes
+- `SectionTitle`: encabezado reutilizable para cada bloque
+- `TestimonialCard`: tarjeta individual de testimonio
+- `TiltImage`: imagen principal con efecto de inclinación
+- `LenisScroll`: configuración del desplazamiento suave
 
-#### **Navbar**
-Barra de navegación responsive con enlaces a las secciones principales.
+### Secciones
 
-#### **Footer**
-Pie de página con información de contacto y enlaces importantes.
+- `HeroSection`: propuesta de valor y CTAs iniciales
+- `FeaturesSection`: características y demostraciones visuales
+- `TestimonialSection`: prueba social con testimonios
+- `PricingSection`: planes y precios
+- `ContactSection`: formulario de contacto
+- `CTASection`: cierre con llamado a la acción
 
-#### **SectionTitle**
-Componente reutilizable para títulos de secciones con estilos consistentes.
+## Notas de implementación
 
-#### **TestimonialCard**
-Tarjetas de testimonios de clientes con diseño atractivo.
+- El proyecto usa módulos ES6 y configuración moderna de Vite.
+- Tailwind CSS se integra mediante el plugin oficial de Vite.
+- Las animaciones se resuelven con Motion y disparadores por viewport.
+- Lenis se usa para suavizar el scroll sin dependencias pesadas.
+- Los datos de contenido están centralizados en `src/data/` para evitar duplicación.
 
-#### **TiltImage**
-Componente de imagen con efecto de inclinación 3D al pasar el ratón.
+## Autor
 
-#### **LenisScroll**
-Implementa desplazamiento suave Lenis en toda la aplicación.
-
-## Secciones de la Página
-
-### 1. **HeroSection**
-- Sección principal con headline impactante
-- Botón de llamada a la acción (CTA)
-- Características destacadas
-- Banner con información de prueba gratuita
-
-### 2. **FeaturesSection**
-Presenta las características clave del sistema:
-- Configuración en 5 minutos
-- Experiencia perfecta
-- Altamente personalizable
-
-### 3. **TestimonialSection**
-Muestra testimonios y referencias de clientes satisfechos.
-
-### 4. **PricingSection**
-Planes de precios con diferentes opciones según las necesidades.
-
-### 5. **ContactSection**
-Formulario de contacto para consultas y demás información.
-
-### 6. **CTASection**
-Sección final con un llamado a la acción principal para conversiones.
-
-## Datos Estáticos
-
-El proyecto utiliza archivos de datos en `src/data/` para mantener la información centralizada:
-
-- **features.js** - Características del producto
-- **pricing.js** - Planes y precios
-- **testimonial.js** - Testimonios de clientes
-- **navlinks.js** - Enlaces de navegación
-- **footer.js** - Información del pie de página
-
-
-### Animaciones
-- Animaciones suaves con Motion library
-- Efectos de entrada/salida en secciones
-- Transiciones fluidas con spring physics
-
-
-### Optimización
-- Lazy loading con Vite
-- Hot Module Replacement en desarrollo
-- Build optimizado para producción
-
-
-## Configuración
-
-### Vite (`vite.config.js`)
-```javascript
-- Plugin React para soporte de JSX
-- Plugin Tailwind CSS para estilos
-```
-
-### ESLint (`eslint.config.js`)
-- Configuración estándar de JavaScript
-- Reglas para React Hooks
-- React Refresh plugin
-
-
-
-## Notas de Desarrollo
-
-- El proyecto usa módulos ES6 (`"type": "module"` en package.json)
-- Tailwind CSS está integrado mediante el plugin de Vite
-- Las animaciones se implementan con Motion y viewport triggers
-- Lenis proporciona un desplazamiento suave personalizado
-
-
-
-
-## Checklist de Features
-
-- [x] Sistema de reservas automatizado
-- [x] Página de inicio responsive
-- [x] Secciones de características
-- [x] Testimonios de clientes
-- [x] Planes de precios
-- [x] Formulario de contacto
-- [x] Animaciones suaves
-- [x] Desplazamiento fluido
-- [ ] Backend de autenticación
-- [ ] Dashboard de administración
-- [ ] Integración de pagos
-- [ ] Notificaciones por email
-
----
-
-
-## Desarrollador del Proyecto   
-
-- Camilo Andres Sanchez Roncancio
-- scamilosanchez1941@gmail.com
-- www.linkedin.com/in/camilo-sánchez-roncancio-0b7717274
+Camilo Sanchez 

@@ -8,15 +8,15 @@ export default function TestimonialSection() {
         <div id="testimonials" className="px-4 md:px-16 lg:px-24 xl:px-32">
             <SectionTitle text1="Testimonios" text2="No se fíen solo de nuestras palabras." text3="Escucha lo que dicen nuestros usuarios. Siempre buscamos maneras de mejorar. Si tu experiencia con nosotros ha sido positiva, déjanos una reseña." />
 
-            <Marquee className="max-w-5xl mx-auto mt-11" gradient={true} speed={25} gradientColor="#000">
-                <div className="flex items-center justify-center py-5 overflow-hidden">
+            <Marquee className="mx-auto mt-11 max-w-5xl" gradient={true} speed={25} gradientColor="#020617">
+                <div className="flex items-stretch justify-center overflow-hidden py-5">
                     {[...testimonialsData, ...testimonialsData].map((testimonial, index) => (
                         <TestimonialCard key={index} index={index} testimonial={testimonial} />
                     ))}
                 </div>
             </Marquee>
-            <Marquee className="max-w-5xl mx-auto" gradient={true} speed={25} direction="right" gradientColor="#000">
-                <div className="flex items-center justify-center py-5 overflow-hidden">
+            <Marquee className="mx-auto max-w-5xl" gradient={true} speed={25} direction="right" gradientColor="#020617">
+                <div className="flex items-stretch justify-center overflow-hidden py-5">
                     {[...testimonialsData, ...testimonialsData].map((testimonial, index) => (
                         <TestimonialCard key={index} index={index} testimonial={testimonial} />
                     ))}

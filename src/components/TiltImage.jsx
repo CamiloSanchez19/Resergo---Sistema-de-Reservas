@@ -9,13 +9,8 @@ const springValues = {
 
 export default function TiltedImage({ rotateAmplitude = 3, }) {
     const ref = useRef(null);
-    const x = useMotionValue(0);
-    const y = useMotionValue(0);
     const rotateX = useSpring(useMotionValue(0), springValues);
     const rotateY = useSpring(useMotionValue(0), springValues);
-    const rotateFigcaption = useSpring(0, { stiffness: 350, damping: 30, mass: 1 });
-
-    const [lastY, setLastY] = useState(0);
 
     function handleMouse(e) {
         if (!ref.current) return;
@@ -29,19 +24,11 @@ export default function TiltedImage({ rotateAmplitude = 3, }) {
 
         rotateX.set(rotationX);
         rotateY.set(rotationY);
-
-        x.set(e.clientX - rect.left);
-        y.set(e.clientY - rect.top);
-
-        const velocityY = offsetY - lastY;
-        rotateFigcaption.set(-velocityY * 0.6);
-        setLastY(offsetY);
     }
 
     function handleMouseLeave() {
         rotateX.set(0);
         rotateY.set(0);
-        rotateFigcaption.set(0);
     }
 
     return (
@@ -51,9 +38,9 @@ export default function TiltedImage({ rotateAmplitude = 3, }) {
             viewport={{ once: true }}
             transition={{ type: "spring", stiffness: 320, damping: 70, mass: 1 }}
         >
-            <motion.div className="relative [transform-style:preserve-3d] w-full max-w-4xl" style={{ rotateX, rotateY }} >
+            <motion.div className="surface-panel relative w-full max-w-4xl overflow-hidden p-2 [transform-style:preserve-3d]" style={{ rotateX, rotateY }} >
                 <motion.img src="/assets/imagen-1.png"
-                    className="w-full rounded-[15px] will-change-transform [transform:translateZ(0)] border-[2px] border-emerald-500 rounded-lgñ"
+                    className="w-full rounded-[22px] object-cover will-change-transform [transform:translateZ(0)]"
                     alt="hero section showcase"
                 />
             </motion.div>
